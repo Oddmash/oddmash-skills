@@ -23,7 +23,7 @@ Follow the [Oddmash GitHub account policy](https://github.com/Oddmash/.github/bl
 
 Start from the latest authorized user goal, within applicable safety, repository authority, public contracts and accessibility requirements. Establish product purpose and first useful action, then choose the smallest usable design. Apply shared defaults only when they serve that purpose. Existing implementation, screenshots and previous layout choices are evidence and constraints to inspect, not automatic reasons to preserve UI. If they conflict with an authorized redesign, update the decision and its outcome-based tests together; do not weaken real compatibility or accessibility checks.
 
-Use the role map in [README.md](README.md). Load the primary decision owner, the product playbook when relevant, and only the specialists triggered by the changed scope. Resolve contradictory guidance before coding. If repeated feedback reveals a systemic design issue, revisit the original decision and its owning guidance instead of appending a new exception each time.
+Use the current [role map in the unified catalog](https://github.com/Oddmash/oddmash-ai/blob/main/catalog/README.md). The local README describes the historical catalog only. Load the primary decision owner, the product playbook when relevant, and only the specialists triggered by the changed scope. Resolve contradictory guidance before coding. If repeated feedback reveals a systemic design issue, revisit the original decision and its owning guidance instead of appending a new exception each time.
 
 ## Integration contract
 

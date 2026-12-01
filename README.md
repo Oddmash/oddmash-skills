@@ -1,6 +1,6 @@
 # Oddmash Skills
 
-> **Legacy repository.** New skill development, installation and improvement proposals belong to the [Oddmash AI catalog](https://github.com/Oddmash/oddmash-ai/tree/main/catalog). Follow the [migration guide](https://github.com/Oddmash/oddmash-ai/blob/main/docs/unified-source-migration.md) before replacing existing local links. This repository preserves historical revisions, links and existing installations; it is not the source for new guidance.
+> **Legacy repository.** New skill development, installation and improvement proposals belong to the [Oddmash AI catalog](https://github.com/Oddmash/oddmash-ai/tree/main/catalog). Follow the [migration guide](https://github.com/Oddmash/oddmash-ai/blob/main/docs/unified-source-migration.md) before replacing existing local links. This repository preserves historical revisions, links and existing installations; it is not the source for new guidance. The catalog table and contribution instructions below describe the legacy revision for existing installations and historical reproduction only. For current usage, use the unified catalog and its installation instructions.
 
 Reusable instructions for people and coding agents working on Oddmash products, from initial product decisions to delivery, release, and ongoing improvement.
 
