@@ -2,7 +2,7 @@
 
 Follow the [Oddmash concurrent work claims](https://github.com/Oddmash/.github/blob/main/AGENTS.md#concurrent-work-claims) and organization collaboration rules before implementation, review, CI retries, or merges.
 
-Follow the [Oddmash organization agreements](https://github.com/Oddmash/.github/blob/main/AGENTS.md). This repository owns reusable skill text and installation tooling. Product repositories own their build commands, deployment, API contracts, and local instructions.
+Follow the [Oddmash organization agreements](https://github.com/Oddmash/.github/blob/main/AGENTS.md). This repository preserves legacy reusable skill text and installer history. New skill development, installation and proposals belong to the [Oddmash AI catalog](https://github.com/Oddmash/oddmash-ai/tree/main/catalog). Product repositories own their build commands, deployment, API contracts, and local instructions.
 
 - Use English for skill manifests, instructions, and commit messages. Keep names stable across changes and make activation boundaries explicit.
 - Apply the organization's plain-language convention in skill instructions and generated product copy. Avoid em dashes (U+2014), en dashes (U+2013) as sentence punctuation, decorative separators, and generic slogans; use direct sentences and preserve literal code or quotations.
@@ -27,7 +27,7 @@ Use the role map in [README.md](README.md). Load the primary decision owner, the
 
 ## Integration contract
 
-- This repository is the source of truth for reusable skills. Do not move agent runtime code, credentials, deployment policy, or product-specific authority here.
+- The unified Oddmash AI catalog is the source of truth for reusable skills. Keep legacy revisions available for historical reproduction only. Do not move agent runtime code, credentials, deployment policy, or product-specific authority here.
 - Agent maintainers consume skills by exact path at a reviewed immutable commit, with independent upgrade and rollback decisions. Preserve stable skill names and paths or document migrations.
 - Keep implementation lessons in the skill that owns the decision. Link the public product evidence in the change record, and leave product selectors, spacing values, article catalogs, and release commands in the product repository. Record what was observed in automation, the browser, or production.
 - Changes to a skill's activation, expected evidence, or compatibility must describe the impact on consumers. A skill cannot grant access, approve a deployment, or override the organization agreements or target repository contracts.
@@ -43,4 +43,4 @@ Follow the [Oddmash agent attribution convention](https://github.com/Oddmash/.gi
 
 ## Skill improvement feedback
 
-Route recurring verified non-security product-quality findings through the [skill improvement proposal workflow](docs/skill-improvement-proposals.md). Maintain one open proposal per owning skill and evidence category, distinguish product defects from shared guidance gaps, and retain independent reviewed consumer upgrades. Skills and agents do not publish or modify guidance without explicit maintainer authorization.
+Route recurring verified non-security product-quality findings through the [canonical skill improvement proposal workflow](https://github.com/Oddmash/oddmash-ai/blob/main/catalog/docs/skill-improvement-proposals.md). Maintain one open proposal per owning skill and evidence category, distinguish product defects from shared guidance gaps, and retain independent reviewed consumer upgrades. Skills and agents do not publish or modify guidance without explicit maintainer authorization.
